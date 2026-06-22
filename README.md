@@ -1,8 +1,8 @@
 # ArmAngleModel
 
-Estimate **Baseball Savant-style arm angle** from inexpensive **TrackMan** release data and generate Savant-style back-view arm angle graphics for college and amateur pitchers—without Hawk-Eye shoulder tracking.
+Estimate **Baseball Savant-style arm angle** from **TrackMan** release data and generate Savant-style back-view arm angle graphics for college pitchers—without official shoulder tracking/measurements.
 
-The project trains a model on MLB Statcast pitch data (where Savant arm angle is known), then applies that model to TrackMan CSV exports at game or practice scale.
+The project trains a model on MLB Statcast pitch data (where Savant arm angle is known), then applies that model to TrackMan CSV data.
 
 ---
 
@@ -14,6 +14,12 @@ The project trains a model on MLB Statcast pitch data (where Savant arm angle is
 | `download_savant_backdrops.py` | One-time setup: downloads Savant backdrop PNGs |
 | `model-builder.py` | Trains `arm-angle-model.pkl` from the training CSV |
 | `arm-angles.py` | **Production script** — reads TrackMan data, predicts angles, renders PNGs |
+
+### Examples
+
+| High slot (LHP) | Middle slot (RHP) |
+|:---:|:---:|
+| ![High slot LHP example](Example-Output/HighLHP_EX_ArmAngle.png) | ![Middle slot RHP example](Example-Output/MiddleRHP_EX_ArmAngle.png) |
 
 **Typical workflow**
 
